@@ -11,11 +11,11 @@ Radiophobia 3
 :::
 
 ::: screenshots
-![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/1.png)
-![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/2.png)
-![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/3.png)
-![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/4.png)
-![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/5.png)
+![Скриншот 1](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/1.jpg)
+![Скриншот 2](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/2.jpg)
+![Скриншот 3](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/3.jpg)
+![Скриншот 4](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/4.jpg)
+![Скриншот 5](https://raw.githubusercontent.com/I-AmDead/RP_Assets/main/screenshots/5.jpg)
 :::
 
 ::: buttons
