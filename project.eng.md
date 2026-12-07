@@ -23,8 +23,8 @@ Radiophobia 3
 :::
 
 <span style="color: #f0a25b;">**Platform**</span> · OGSR Engine
-<span style="color: #f0a25b;">**Developer**</span> · SeeZ0  
-<span style="color: #f0a25b;">**Current version**</span> · 1.19  
+<span style="color: #f0a25b;">**Developer**</span> · SeeZ0
+<span style="color: #f0a25b;">**Current version**</span> · 1.20
 <span style="color: #f0a25b;">**Languages**</span> · Russian and English
 
 RadioPhobia 3 is a global mod focused primarily on combat realism and immersion. The modification includes new and reworked quests, an additional freeplay storyline, a revamped weapon arsenal, a tougher economy, thirst mechanics, a flashlight battery system, and significant graphical improvements.
